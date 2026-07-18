@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preços — Seu Nome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M8 9L4 12L8 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 9L20 12L16 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 6.5L10.5 17.5" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      Seu Nome
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="precos.html" class="active">Preços</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contato.html" class="btn btn-ghost btn-sm">Fale comigo</a>
+      <button class="nav-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav">
+  <div class="mobile-nav-top">
+    <span class="brand">Seu Nome</span>
+    <button class="mobile-close" aria-label="Fechar menu">&times;</button>
+  </div>
+  <a href="index.html">Início</a>
+  <a href="precos.html">Preços</a>
+  <a href="portfolio.html">Portfólio</a>
+  <a href="blog.html">Blog</a>
+  <a href="contato.html">Contato</a>
+</div>
+
+<!-- ===================== PAGE HERO ===================== -->
+<header class="hero hero-photo hero-photo-sm">
+  <div class="hero-bg" style="background-image:url('imagens/banner3.jpg');"></div>
+  <div class="hero-overlay"></div>
+  <div class="wrap hero-content">
+    <p class="eyebrow hero-eyebrow">Preços</p>
+    <h1>Planos para cada <em>fase</em> do seu negócio</h1>
+    <p class="lede hero-lede">Veja como funciona o processo e escolha o plano ideal para o seu site.</p>
+  </div>
+</header>
+
+<!-- ===================== COMO FUNCIONA ===================== -->
+<section>
+  <div class="wrap">
+    <div class="section-head" style="max-width:820px;">
+      <p class="eyebrow">Como funciona</p>
+      <h2 style="font-size:clamp(20px, 2.4vw, 30px);">Do primeiro contato até o <em>site no ar</em></h2>
+      <p>Um processo simples e transparente, em 5 passos.</p>
+    </div>
+
+    <div class="steps-timeline">
+      <div class="step-item">
+        <span class="step-number">1</span>
+        <div class="step-text">
+          <h3>Conversamos</h3>
+          <p>Você me conta sobre seu negócio, seus objetivos e seu público.</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <span class="step-number">2</span>
+        <div class="step-text">
+          <h3>Planejamento</h3>
+          <p>Organizo a estrutura do site e defino o visual.</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <span class="step-number">3</span>
+        <div class="step-text">
+          <h3>Desenvolvimento</h3>
+          <p>Transformo o projeto em um site rápido, responsivo e profissional.</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <span class="step-number">4</span>
+        <div class="step-text">
+          <h3>Revisão</h3>
+          <p>Você envia os ajustes e refinamos tudo.</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <span class="step-number">5</span>
+        <div class="step-text">
+          <h3>Publicação</h3>
+          <p>Seu site vai ao ar e fica pronto para receber clientes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section style="padding-top:16px;">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Investimento</p>
+      <h2>Escolha a <em>solução ideal</em> para o seu negócio</h2>
+      <p>Independentemente do estágio da sua empresa, temos a solução certa para fortalecer sua presença digital. Todos os projetos são desenvolvidos com foco em design profissional, desempenho, experiência do usuário e resultados.</p>
+    </div>
+    <p style="font-size:12.5px; color:var(--ink-faint); text-align:center; margin:-24px auto 40px; max-width:520px;">Os valores apresentados são a partir de e podem variar conforme a complexidade e as funcionalidades do projeto.</p>
+
+    <div class="pricing-grid pricing-grid-4">
+
+      <div class="price-card">
+        <div class="price-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 18V9l8-5 8 5v9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 18v-6h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Landing Page</h3>
+        <div class="price-value"><span class="price-from">A partir de</span>R$ 550</div>
+        <p class="lede">Ideal para divulgar um serviço, produto, evento ou campanha de forma estratégica, transformando visitantes em contatos e oportunidades de negócio.</p>
+
+        <p class="price-included">O que está incluso</p>
+        <ul class="price-features">
+          <li><span class="feature-check">✔</span>Design personalizado e responsivo</li>
+          <li><span class="feature-check">✔</span>Página única com até 8 seções</li>
+          <li><span class="feature-check">✔</span>Organização do conteúdo com base no material enviado por você</li>
+          <li><span class="feature-check">✔</span>Botão de WhatsApp e formulário de contato</li>
+          <li><span class="feature-check">✔</span>Integração com redes sociais</li>
+          <li><span class="feature-check">✔</span>Otimização para dispositivos móveis</li>
+          <li><span class="feature-check">✔</span>SEO básico para mecanismos de busca</li>
+          <li><span class="feature-check">✔</span>Configuração de domínio e certificado SSL</li>
+          <li><span class="feature-check">✔</span>Até 2 rodadas de ajustes durante o desenvolvimento</li>
+          <li><span class="feature-check">✔</span>Entrega pronta para publicação</li>
+        </ul>
+
+        <div class="price-meta">
+          <div><strong>Prazo estimado</strong><span>7 a 10 dias úteis</span></div>
+          <div><strong>Revisões</strong><span>até 2 rodadas</span></div>
+        </div>
+
+        <p class="price-ideal"><strong>Ideal para:</strong> profissionais liberais, lançamentos, eventos, campanhas e divulgação de serviços.</p>
+        <a href="contato.html" class="btn btn-ghost btn-sm" style="justify-content:center; margin-top:16px;">Quero este plano</a>
+      </div>
+
+      <div class="price-card featured">
+        <span class="price-badge">⭐ Mais escolhido</span>
+        <div class="price-icon">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M4 9h16" stroke="currentColor" stroke-width="1.6"/></svg>
+        </div>
+        <h3>Site Institucional</h3>
+        <div class="price-value"><span class="price-from">A partir de</span>R$ 900</div>
+        <p class="lede">Apresente sua empresa com profissionalismo, fortaleça sua credibilidade e ofereça aos seus clientes todas as informações necessárias em um site moderno e de fácil navegação.</p>
+
+        <p class="price-included">O que está incluso</p>
+        <ul class="price-features">
+          <li><span class="feature-check">✔</span>Até 5 páginas personalizadas</li>
+          <li><span class="feature-check">✔</span>Home, Sobre, Serviços, Contato e Blog ou Portfólio</li>
+          <li><span class="feature-check">✔</span>Layout exclusivo e responsivo</li>
+          <li><span class="feature-check">✔</span>Organização do conteúdo com base no material enviado por você</li>
+          <li><span class="feature-check">✔</span>Formulário de contato</li>
+          <li><span class="feature-check">✔</span>Botão de WhatsApp</li>
+          <li><span class="feature-check">✔</span>Integração com Google Maps e redes sociais</li>
+          <li><span class="feature-check">✔</span>SEO básico em todas as páginas</li>
+          <li><span class="feature-check">✔</span>Otimização de velocidade</li>
+          <li><span class="feature-check">✔</span>Painel WordPress para gerenciamento do conteúdo</li>
+          <li><span class="feature-check">✔</span>Treinamento básico para edição do site</li>
+          <li><span class="feature-check">✔</span>Até 3 rodadas de ajustes durante o desenvolvimento</li>
+        </ul>
+
+        <div class="price-meta">
+          <div><strong>Prazo estimado</strong><span>12 a 20 dias úteis</span></div>
+          <div><strong>Revisões</strong><span>até 3 rodadas</span></div>
+        </div>
+
+        <p class="price-ideal"><strong>Ideal para:</strong> empresas, consultórios, clínicas, escritórios, profissionais liberais e prestadores de serviço.</p>
+        <a href="contato.html" class="btn btn-primary btn-sm" style="justify-content:center; margin-top:16px;">Quero este plano</a>
+      </div>
+
+      <div class="price-card">
+        <div class="price-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="20" r="1.4" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="20" r="1.4" stroke="currentColor" stroke-width="1.6"/><path d="M2 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Loja Virtual</h3>
+        <div class="price-value"><span class="price-from">A partir de</span>R$ 1.400</div>
+        <p class="lede">Venda seus produtos online com uma loja virtual completa, segura e preparada para oferecer uma excelente experiência de compra.</p>
+
+        <p class="price-included">O que está incluso</p>
+        <ul class="price-features">
+          <li><span class="feature-check">✔</span>Layout personalizado</li>
+          <li><span class="feature-check">✔</span>Loja virtual em WooCommerce</li>
+          <li><span class="feature-check">✔</span>Cadastro de até 30 produtos</li>
+          <li><span class="feature-check">✔</span>Configuração de categorias</li>
+          <li><span class="feature-check">✔</span>Página da loja e páginas de produtos</li>
+          <li><span class="feature-check">✔</span>Carrinho e checkout</li>
+          <li><span class="feature-check">✔</span>Área do cliente</li>
+          <li><span class="feature-check">✔</span>Configuração de pagamentos (Pix, cartão e boleto)</li>
+          <li><span class="feature-check">✔</span>Configuração de frete</li>
+          <li><span class="feature-check">✔</span>Botão de WhatsApp</li>
+          <li><span class="feature-check">✔</span>SEO básico</li>
+          <li><span class="feature-check">✔</span>Site responsivo</li>
+          <li><span class="feature-check">✔</span>Treinamento para cadastro de produtos</li>
+        </ul>
+
+        <p class="price-ideal"><strong>Ideal para:</strong> pequenos e médios negócios que desejam vender pela internet.</p>
+        <a href="contato.html" class="btn btn-ghost btn-sm" style="justify-content:center; margin-top:16px;">Quero este plano</a>
+      </div>
+
+      <div class="price-card">
+        <div class="price-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9.5 3h5l1 3.2 3.3 1.3 2.6-2 3 4-2 2.6.6 3.4-3.3 1.3-1 3.2h-5l-1-3.2-3.3-1.3-2.6 2-3-4 2-2.6-.6-3.4 3.3-1.3z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" stroke="currentColor" stroke-width="1.4"/></svg>
+        </div>
+        <h3>Desenvolvimento Personalizado</h3>
+        <div class="price-value"><span class="price-from">Valores</span>sob consulta</div>
+        <p class="lede">Cada empresa possui necessidades específicas. Desenvolvemos projetos totalmente personalizados para quem busca soluções exclusivas, maior escalabilidade e funcionalidades avançadas.</p>
+
+        <p class="price-included">O que podemos desenvolver</p>
+        <ul class="price-features">
+          <li><span class="feature-check">✔</span>Sites corporativos de grande porte</li>
+          <li><span class="feature-check">✔</span>Sistemas web personalizados</li>
+          <li><span class="feature-check">✔</span>Plataformas de cursos (EAD)</li>
+          <li><span class="feature-check">✔</span>Marketplaces</li>
+          <li><span class="feature-check">✔</span>Portais e áreas restritas</li>
+          <li><span class="feature-check">✔</span>Sistemas de agendamento</li>
+          <li><span class="feature-check">✔</span>Integrações com APIs e sistemas externos</li>
+          <li><span class="feature-check">✔</span>Funcionalidades sob medida</li>
+          <li><span class="feature-check">✔</span>Projetos de alta complexidade</li>
+          <li><span class="feature-check">✔</span>Consultoria e planejamento estratégico</li>
+        </ul>
+
+        <p class="price-ideal"><strong>Ideal para:</strong> empresas, clínicas, startups, franquias e negócios que precisam de uma solução desenvolvida sob medida.</p>
+        <a href="contato.html" class="btn btn-ghost btn-sm" style="justify-content:center; margin-top:16px;">Solicitar orçamento</a>
+      </div>
+
+    </div>
+
+    <div class="not-included">
+      <p class="not-included-title">Não incluso nos planos</p>
+      <ul>
+        <li>Registro de domínio</li>
+        <li>Hospedagem</li>
+        <li>Produção de textos</li>
+        <li>Identidade visual</li>
+        <li>Logotipo</li>
+        <li>Banco de imagens premium</li>
+        <li>Alterações após aprovação do layout (além das revisões já inclusas)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== POR QUE TRABALHAR COMIGO ===================== -->
+<section style="padding-bottom:48px;">
+  <div class="wrap">
+    <div class="benefits-header">
+      <div>
+        <h2>Por que trabalhar <em>comigo?</em></h2>
+        <p>Meu objetivo não é apenas criar um site bonito, mas desenvolver uma presença digital que transmita profissionalismo, gere confiança e ajude o seu negócio a crescer.</p>
+      </div>
+      <a href="contato.html" class="btn btn-ghost btn-sm">→ Falar comigo</a>
+    </div>
+
+    <div class="benefits-grid-4">
+      <div class="benefit-item">
+        <span class="benefit-emoji">✨</span>
+        <h3>Projetos personalizados</h3>
+        <p>Nada de soluções prontas. Cada site é desenvolvido de acordo com as necessidades e os objetivos do seu negócio.</p>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-emoji">📱</span>
+        <h3>Experiência em todos os dispositivos</h3>
+        <p>Seu site será totalmente responsivo, garantindo uma navegação agradável em computadores, tablets e celulares.</p>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-emoji">🚀</span>
+        <h3>Foco em desempenho</h3>
+        <p>Sites rápidos, organizados e preparados para oferecer uma boa experiência ao visitante desde o primeiro acesso.</p>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-emoji">💚</span>
+        <h3>Parceria e transparência</h3>
+        <p>Valorizo uma comunicação clara durante todo o projeto, mantendo você informado em cada etapa do desenvolvimento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section style="padding-top:32px;">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Dúvidas</p>
+      <h2>Perguntas <em>frequentes</em></h2>
+      <p>Ainda com dúvidas sobre os planos? Me chame no WhatsApp.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Quanto tempo leva?<span class="faq-plus"></span></summary>
+        <p>Normalmente entre 7 e 20 dias úteis, dependendo do projeto e do envio dos materiais.</p>
+      </details>
+      <details class="faq-item">
+        <summary>O domínio e a hospedagem estão inclusos?<span class="faq-plus"></span></summary>
+        <p>Não. Eles são contratados no nome do cliente para que o site seja totalmente seu. Posso cuidar de toda a configuração.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Posso pedir alterações?<span class="faq-plus"></span></summary>
+        <p>Sim. Durante o desenvolvimento fazemos os ajustes necessários para que o resultado fique do jeito que você imaginou.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Como funciona o pagamento?<span class="faq-plus"></span></summary>
+        <p>O pagamento é feito em etapas: uma entrada para iniciar o projeto e o restante na entrega do site.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Vou conseguir atualizar o site sozinho?<span class="faq-plus"></span></summary>
+        <p>Sim. Se o projeto for em WordPress, você poderá editar textos, imagens e conteúdos sem depender de mim. Também ofereço suporte caso precise.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M8 9L4 12L8 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 9L20 12L16 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 6.5L10.5 17.5" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        Seu Nome
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="index.html">Início</a>
+          <a href="precos.html">Preços</a>
+          <a href="portfolio.html">Portfólio</a>
+          <a href="blog.html">Blog</a>
+          <a href="contato.html">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Redes sociais</h4>
+          <a href="#">WhatsApp</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Seu Nome. Todos os direitos reservados.</span>
+      <span>Feito com WordPress &amp; Bricks Builder</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

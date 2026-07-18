@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio — Seu Nome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M8 9L4 12L8 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 9L20 12L16 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 6.5L10.5 17.5" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      Seu Nome
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="precos.html">Preços</a></li>
+      <li><a href="portfolio.html" class="active">Portfólio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contato.html" class="btn btn-ghost btn-sm">Fale comigo</a>
+      <button class="nav-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav">
+  <div class="mobile-nav-top">
+    <span class="brand">Seu Nome</span>
+    <button class="mobile-close" aria-label="Fechar menu">&times;</button>
+  </div>
+  <a href="index.html">Início</a>
+  <a href="precos.html">Preços</a>
+  <a href="portfolio.html">Portfólio</a>
+  <a href="blog.html">Blog</a>
+  <a href="contato.html">Contato</a>
+</div>
+
+<!-- ===================== PAGE HERO ===================== -->
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Trabalhos realizados</p>
+    <h1>Alguns projetos que já <em>coloquei no ar</em></h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cada projeto abaixo é fictício, usado apenas como exemplo de layout.</p>
+  </div>
+</header>
+
+<!-- ===================== FILTERS ===================== -->
+<section style="padding-top:0; padding-bottom:0;">
+  <div class="wrap">
+    <div class="filters">
+      <button class="filter-chip active" data-filter="all">Todos</button>
+      <button class="filter-chip" data-filter="landing">Landing Page</button>
+      <button class="filter-chip" data-filter="site">Site Institucional</button>
+      <button class="filter-chip" data-filter="ecommerce">E-commerce</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS GRID ===================== -->
+<section>
+  <div class="wrap">
+    <div class="projects-grid">
+
+      <div class="project-card" data-category="site">
+        <div class="project-body">
+          <div class="bar w60"></div>
+          <div class="bar w40"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">WordPress</span><span class="tag">Elementor</span></div>
+          <h3>Studio Fictício Arquitetura</h3>
+          <p>Lorem ipsum dolor sit amet, site institucional para escritório de arquitetura.</p>
+          <a href="#" class="project-link">Ver projeto</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="landing">
+        <div class="project-image">
+          <img src="imagens/ravenadiniz.png" alt="Site de Ravena Diniz Psicóloga">
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+          <h3>Ravena Diniz Psicóloga</h3>
+          <p>Lorem ipsum dolor sit amet, landing page para consultório de psicologia.</p>
+          <a href="#" class="project-link">Ver projeto</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="ecommerce">
+        <div class="project-body">
+          <div class="bar w60"></div>
+          <div class="bar w80"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">WooCommerce</span><span class="tag">Bricks</span></div>
+          <h3>Loja Fictícia Ateliê</h3>
+          <p>Lorem ipsum dolor sit amet, loja virtual com catálogo de até 30 produtos.</p>
+          <a href="#" class="project-link">Ver projeto</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="site">
+        <div class="project-body">
+          <div class="bar w40"></div>
+          <div class="bar w60"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">WordPress</span><span class="tag">CSS</span></div>
+          <h3>Consultório Exemplo Saúde</h3>
+          <p>Lorem ipsum dolor sit amet, site institucional para profissional liberal da saúde.</p>
+          <a href="#" class="project-link">Ver projeto</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="landing">
+        <div class="project-body">
+          <div class="bar w60"></div>
+          <div class="bar w40"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">Elementor</span><span class="tag">HTML</span></div>
+          <h3>Evento Fictício 2026</h3>
+          <p>Lorem ipsum dolor sit amet, página única para divulgação e inscrições de evento.</p>
+          <a href="#" class="project-link">Ver projeto</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="ecommerce">
+        <div class="project-body">
+          <div class="bar w80"></div>
+          <div class="bar w60"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">WooCommerce</span><span class="tag">Bricks</span></div>
+          <h3>Marca Fictícia Acessórios</h3>
+          <p>Lorem ipsum dolor sit amet, loja completa com carrinho e pagamento online.</p>
+          <a href="#" class="project-link">Ver projeto</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA ===================== -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-banner">
+      <h2>Gostou do que viu? Seu projeto pode ser o próximo daqui.</h2>
+      <a href="contato.html" class="btn btn-primary">Solicitar orçamento</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M8 9L4 12L8 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 9L20 12L16 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 6.5L10.5 17.5" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        Seu Nome
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="index.html">Início</a>
+          <a href="precos.html">Preços</a>
+          <a href="portfolio.html">Portfólio</a>
+          <a href="blog.html">Blog</a>
+          <a href="contato.html">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Redes sociais</h4>
+          <a href="#">WhatsApp</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Seu Nome. Todos os direitos reservados.</span>
+      <span>Feito com WordPress &amp; Bricks Builder</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

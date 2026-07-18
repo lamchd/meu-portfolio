@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Seu Nome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M8 9L4 12L8 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 9L20 12L16 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 6.5L10.5 17.5" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </span>
+      Seu Nome
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="precos.html">Preços</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contato.html" class="btn btn-ghost btn-sm">Fale comigo</a>
+      <button class="nav-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav">
+  <div class="mobile-nav-top">
+    <span class="brand">Seu Nome</span>
+    <button class="mobile-close" aria-label="Fechar menu">&times;</button>
+  </div>
+  <a href="index.html">Início</a>
+  <a href="precos.html">Preços</a>
+  <a href="portfolio.html">Portfólio</a>
+  <a href="blog.html">Blog</a>
+  <a href="contato.html">Contato</a>
+</div>
+
+<!-- ===================== PAGE HERO ===================== -->
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Blog</p>
+    <h1>Dicas sobre sites, marca e <em>presença digital</em></h1>
+    <p>Textos fictícios por enquanto — em breve, artigos reais sobre desenvolvimento web, boas práticas e histórias de clientes.</p>
+  </div>
+</header>
+
+<!-- ===================== FILTERS ===================== -->
+<section style="padding-top:0; padding-bottom:0;">
+  <div class="wrap">
+    <div class="filters">
+      <button class="filter-chip active" data-filter="all">Todos</button>
+      <button class="filter-chip" data-filter="dicas">Dicas</button>
+      <button class="filter-chip" data-filter="wordpress">WordPress</button>
+      <button class="filter-chip" data-filter="design">Design</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== POSTS GRID ===================== -->
+<section>
+  <div class="wrap">
+    <div class="projects-grid blog-grid">
+
+      <article class="project-card blog-card" data-category="dicas">
+        <div class="project-body">
+          <div class="bar w60"></div>
+          <div class="bar w40"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">Dicas</span></div>
+          <p class="blog-meta">12 de julho de 2026 · 5 min de leitura</p>
+          <h3>5 sinais de que seu negócio precisa de um site</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Veja os principais sinais de que depender só das redes sociais está limitando seu crescimento.</p>
+          <a href="#" class="project-link">Ler mais →</a>
+        </div>
+      </article>
+
+      <article class="project-card blog-card" data-category="wordpress">
+        <div class="project-body">
+          <div class="bar w80"></div>
+          <div class="bar w40"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">WordPress</span></div>
+          <p class="blog-meta">28 de junho de 2026 · 7 min de leitura</p>
+          <h3>WordPress ou Elementor: qual escolher para o seu site?</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Entenda as diferenças entre as ferramentas e qual faz mais sentido para o seu projeto.</p>
+          <a href="#" class="project-link">Ler mais →</a>
+        </div>
+      </article>
+
+      <article class="project-card blog-card" data-category="design">
+        <div class="project-body">
+          <div class="bar w60"></div>
+          <div class="bar w80"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">Design</span></div>
+          <p class="blog-meta">15 de junho de 2026 · 4 min de leitura</p>
+          <h3>Como escolher as cores certas para a sua marca</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Um guia simples sobre paleta de cores e o que ela comunica sobre o seu negócio.</p>
+          <a href="#" class="project-link">Ler mais →</a>
+        </div>
+      </article>
+
+      <article class="project-card blog-card" data-category="dicas">
+        <div class="project-body">
+          <div class="bar w40"></div>
+          <div class="bar w60"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">Dicas</span></div>
+          <p class="blog-meta">2 de junho de 2026 · 6 min de leitura</p>
+          <h3>7 passos para preparar os textos e imagens do seu site</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Um checklist simples para organizar o material antes de começar o projeto do seu site.</p>
+          <a href="#" class="project-link">Ler mais →</a>
+        </div>
+      </article>
+
+      <article class="project-card blog-card" data-category="wordpress">
+        <div class="project-body">
+          <div class="bar w60"></div>
+          <div class="bar w40"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">WordPress</span></div>
+          <p class="blog-meta">20 de maio de 2026 · 5 min de leitura</p>
+          <h3>WooCommerce: como funciona uma loja virtual no WordPress</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Entenda como o WooCommerce funciona e o que considerar antes de vender online.</p>
+          <a href="#" class="project-link">Ler mais →</a>
+        </div>
+      </article>
+
+      <article class="project-card blog-card" data-category="design">
+        <div class="project-body">
+          <div class="bar w80"></div>
+          <div class="bar w60"></div>
+          <div class="block"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags"><span class="tag">Design</span></div>
+          <p class="blog-meta">8 de maio de 2026 · 4 min de leitura</p>
+          <h3>Por que a primeira impressão do seu site importa tanto</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Os visitantes decidem em segundos se vão confiar no seu negócio — veja como conquistá-los.</p>
+          <a href="#" class="project-link">Ler mais →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA ===================== -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-banner">
+      <h2>Pronto para tirar o site do seu negócio do papel?</h2>
+      <a href="contato.html" class="btn btn-primary">Solicitar orçamento</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="brand">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M8 9L4 12L8 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 9L20 12L16 15" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 6.5L10.5 17.5" stroke="#B9789E" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        Seu Nome
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="index.html">Início</a>
+          <a href="precos.html">Preços</a>
+          <a href="portfolio.html">Portfólio</a>
+          <a href="blog.html">Blog</a>
+          <a href="contato.html">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Redes sociais</h4>
+          <a href="#">WhatsApp</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Seu Nome. Todos os direitos reservados.</span>
+      <span>Feito com WordPress &amp; Bricks Builder</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
